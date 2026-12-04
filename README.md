@@ -26,37 +26,35 @@ de problemas no sistema operacional Windows.
 ## Conteúdo
 
 1. Computador com lentidão ou travando.
-   
-[ ] "Verificar Armazenamento" </> PS: 
+- [ ] "Verificar Armazenamento" </> PS: 
     get-volume
-[ ] "Investigar Processos" </> PS: 
+- [ ] "Investigar Processos" </> PS: 
     get-process | sort-object CPU -descending | select-objetct -first 10
-[ ] "Verificar Integridade do Windowns" </> CMD:
+- [ ] "Verificar Integridade do Windowns" </> CMD:
     DISM /Online /Cleanup-Image /RestoreHealth
     sfc /scannow
 
-3. Problemas de conectividade.
-   
-[ ] "Consultar Configurações de Rede" </> CMD:
+2. Problemas de conectividade.
+- [ ] "Consultar Configurações de Rede" </> CMD:
     ipconfig /all
-[ ] "Testar a conectividade" </> CMD:
+- [ ] "Testar a conectividade" </> CMD:
     ping 127.0.0.1
-[ ] "Verificar a Pilha TCP/IP Local" </> CMD:
+- [ ] "Verificar a Pilha TCP/IP Local" </> CMD:
     ping [IP_DO_GATEWAY]
     ping google.com
-[ ] "Investigar DNS" </> CMD:
+- [ ] "Investigar DNS" </> CMD:
     nslookup google.com
-[ ] "Investigar a Rota" </> CMD:
+- [ ] "Investigar a Rota" </> CMD:
     tracert google.com
-[ ] "Aplicar Correções"
+- [ ] "Aplicar Correções"
     ipconfig /release
     ipconfig /renew
-[ ] "Pesquisa e Limpeza de Cache DNS" </> CMD:
+- [ ] "Pesquisa e Limpeza de Cache DNS" </> CMD:
     ipconfig/ displaydns
     ipconfig/ flushdns
     
 
-5. Problemas de inicialização.
-6. Problemas de instalação de programas.
-7. Problemas com driver de impressoras.
-8. Arquivos, armazenamento e permissões.
+3. Problemas de inicialização.
+4. Problemas de instalação de programas.
+5. Problemas com driver de impressoras.
+6. Arquivos, armazenamento e permissões.
