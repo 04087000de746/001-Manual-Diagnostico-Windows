@@ -6,22 +6,22 @@ Projeto de estudo voltado ao desenvolvimento de
 conhecimentos em suporte técnico e diagnóstico
 de problemas no sistema operacional Windows.
 
-## Objetivos
+## Procedimentos
 
-- Identificar problemas comuns do Windows.
-- Aprender procedimentos de troubleshooting.
-- Utilizar ferramentas de diagnóstico.
-- Conhecer comandos do CMD e PowerShell.
-- Documentar soluções técnicas.
+01-Computador-Lento.md
+02-Problemas-de-Internet.md
+03-Inicializacao-Windows.md
+04-Instalacao-Programas.md
+05-Problemas-Impressora.md
+06-Arquivos-e-Permissoes.md
 
 ## Ferramentas utilizadas
 
 - Windows 10/11
-- CMD
-- PowerShell
+- CMD & PowerShell
 - Gerenciador de Tarefas
 - Visualizador de Eventos
-- Microsoft Word
+
 
 ## Conteúdo
 
