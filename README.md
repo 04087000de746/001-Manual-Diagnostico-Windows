@@ -26,6 +26,7 @@ de problemas no sistema operacional Windows.
 ## Conteúdo
 
 1. Computador com lentidão ou travando.
+   
 [ ] "Verificar Armazenamento" </> PS: 
     get-volume
 [ ] "Investigar Processos" </> PS: 
@@ -34,7 +35,8 @@ de problemas no sistema operacional Windows.
     DISM /Online /Cleanup-Image /RestoreHealth
     sfc /scannow
 
-2. Problemas de conectividade.
+3. Problemas de conectividade.
+   
 [ ] "Consultar Configurações de Rede" </> CMD:
     ipconfig /all
 [ ] "Testar a conectividade" </> CMD:
@@ -54,7 +56,7 @@ de problemas no sistema operacional Windows.
     ipconfig/ flushdns
     
 
-4. Problemas de inicialização.
-5. Problemas de instalação de programas.
-6. Problemas com driver de impressoras.
-7. Arquivos, armazenamento e permissões.
+5. Problemas de inicialização.
+6. Problemas de instalação de programas.
+7. Problemas com driver de impressoras.
+8. Arquivos, armazenamento e permissões.
