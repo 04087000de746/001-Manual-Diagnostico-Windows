@@ -3,17 +3,17 @@
 ## Sobre o projeto
 
 Projeto de estudo voltado ao desenvolvimento de
-conhecimentos em suporte técnico e diagnóstico
+conhecimentos em Suporte Técnico N1 e diagnóstico
 de problemas no sistema operacional Windows.
 
-## Procedimentos
+## Protocolos
 
-01-Computador-Lento.md
-02-Problemas-de-Internet.md
-03-Inicializacao-Windows.md
-04-Instalacao-Programas.md
-05-Problemas-Impressora.md
-06-Arquivos-e-Permissoes.md
+- 01 Manutenção Computador
+- 02 Conectividade Internet
+- 03 Inicialização Windows
+- 04 Instalação de Programas
+- 05 Problemas de Impressora
+- 06 Arquivos e Permissões
 
 ## Ferramentas utilizadas
 
@@ -25,9 +25,9 @@ de problemas no sistema operacional Windows.
 
 ## Conteúdo
 
-1. Computador lento ou travando.
-2. Problemas de conectividade com a internet.
+1. Computador com lentidão ou travando.
+2. Problemas de conectividade.
 3. Problemas de inicialização.
 4. Problemas de instalação de programas.
-5. Problemas com impressoras.
+5. Problemas com driver de impressoras.
 6. Arquivos, armazenamento e permissões.
