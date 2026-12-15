@@ -26,29 +26,39 @@ de problemas no sistema operacional Windows.
 ## Conteúdo
 
 1. Computador com lentidão ou travando.
+    
 - [ ] "Verificar Armazenamento" </> PS:
 get-volume
+ 
 - [ ] "Investigar Processos" </> PS:
 get-process | sort-object CPU -descending | select-objetct -first 10
+ 
 - [ ] "Verificar Integridade do Windowns" </> CMD:
 DISM /Online /Cleanup-Image /RestoreHealth
 sfc /scannow
-
+ 
 2. Problemas de conectividade.
+ 
 - [ ] "Consultar Configurações de Rede" </> CMD:
 ipconfig /all
+ 
 - [ ] "Testar a conectividade" </> CMD:
 ping 127.0.0.1
+ 
 - [ ] "Verificar a Pilha TCP/IP Local" </> CMD:
 ping [IP_DO_GATEWAY]
 ping google.com
+ 
 - [ ] "Investigar DNS" </> CMD:
 nslookup google.com
+ 
 - [ ] "Investigar a Rota" </> CMD:
 tracert google.com
+ 
 - [ ] "Aplicar Correções"
 ipconfig /release
 ipconfig /renew
+ 
 - [ ] "Pesquisa e Limpeza de Cache DNS" </> CMD:
 ipconfig/ displaydns
 ipconfig/ flushdns
